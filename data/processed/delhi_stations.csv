@@ -1,0 +1,39 @@
+StationId,StationName,agency,lat,lon,code,Status
+DL001,"Alipur, Delhi - DPCC",DPCC,28.8153,77.153,#5024,Active
+DL002,"Anand Vihar, Delhi - DPCC",DPCC,28.6476,77.3158,#301,Active
+DL003,"Ashok Vihar, Delhi - DPCC",DPCC,28.6954,77.1817,#1420,Active
+DL004,"Aya Nagar, Delhi - IMD",IMD,28.4707,77.1099,#108,Active
+DL005,"Bawana, Delhi - DPCC",DPCC,28.7762,77.0511,#1560,Active
+DL006,"Burari Crossing, Delhi - IMD",IMD,28.7257,77.2012,#104,Inactive
+DL007,"CRRI Mathura Road, Delhi - IMD",IMD,28.5512,77.2736,#103,Active
+DL008,"DTU, Delhi - CPCB",CPCB,28.75,77.1113,#118,Active
+DL009,"Dr. Karni Singh Shooting Range, Delhi - DPCC",DPCC,28.4986,77.2648,#1421,Active
+DL010,"Dwarka-Sector 8, Delhi - DPCC",DPCC,28.571,77.0719,#1422,Active
+DL011,"East Arjun Nagar, Delhi - CPCB",,,,,Active
+DL012,"IGI Airport (T3), Delhi - IMD",IMD,28.5628,77.118,#106,Active
+DL013,"IHBAS, Dilshad Garden, Delhi - CPCB",CPCB,28.6812,77.3025,#114,Active
+DL014,"ITO, Delhi - CPCB",CPCB,28.6286,77.2411,#117,Active
+DL015,"Jahangirpuri, Delhi - DPCC",DPCC,28.7328,77.1706,#1423,Active
+DL016,"Jawaharlal Nehru Stadium, Delhi - DPCC",DPCC,28.5803,77.2338,#1424,Active
+DL017,"Lodhi Road, Delhi - IMD",IMD,28.5918,77.2273,#109,Active
+DL018,"Major Dhyan Chand National Stadium, Delhi - DPCC",DPCC,28.6113,77.2377,#1425,Active
+DL019,"Mandir Marg, Delhi - DPCC",DPCC,28.6364,77.2011,#122,Active
+DL020,"Mundka, Delhi - DPCC",DPCC,28.6847,77.0766,#1561,Active
+DL021,"NSIT Dwarka, Delhi - CPCB",CPCB,28.6091,77.0325,#115,Active
+DL022,"Najafgarh, Delhi - DPCC",DPCC,28.5702,76.9338,#1427,Active
+DL023,"Narela, Delhi - DPCC",DPCC,28.8228,77.102,#1426,Active
+DL024,"Nehru Nagar, Delhi - DPCC",DPCC,28.5679,77.2505,#1429,Active
+DL025,"North Campus, DU, Delhi - IMD",IMD,28.6574,77.1585,#105,Active
+DL026,"Okhla Phase-2, Delhi - DPCC",DPCC,28.5308,77.2713,#1428,Active
+DL027,"Patparganj, Delhi - DPCC",DPCC,28.6238,77.2872,#1431,Active
+DL028,"Punjabi Bagh, Delhi - DPCC",DPCC,28.674,77.131,#125,Active
+DL029,"Pusa, Delhi - DPCC",DPCC,28.6396,77.1463,#1563,Active
+DL030,"Pusa, Delhi - IMD",IMD,28.6396,77.1463,#107,Active
+DL031,"R K Puram, Delhi - DPCC",DPCC,28.5633,77.1869,#124,Active
+DL032,"Rohini, Delhi - DPCC",DPCC,28.7325,77.1199,#1430,Active
+DL033,"Shadipur, Delhi - CPCB",CPCB,28.6515,77.1473,#113,Active
+DL034,"Sirifort, Delhi - CPCB",CPCB,28.5504,77.2159,#119,Active
+DL035,"Sonia Vihar, Delhi - DPCC",DPCC,28.7105,77.2495,#1432,Active
+DL036,"Sri Aurobindo Marg, Delhi - DPCC",DPCC,28.5313,77.1902,#1562,Active
+DL037,"Vivek Vihar, Delhi - DPCC",DPCC,28.6723,77.3153,#1435,Active
+DL038,"Wazirpur, Delhi - DPCC",DPCC,28.6998,77.1655,#1434,Active

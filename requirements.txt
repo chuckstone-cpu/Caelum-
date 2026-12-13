@@ -1,0 +1,13 @@
+# Core (Stages 1-5): data, hand-written NumPy math, plots
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+pypdf>=5.0          # reads the CAAQMS station-coordinate PDF
+
+# Checking our hand-written math against libraries (allowed only for checks)
+scipy>=1.13
+scikit-learn>=1.5
+
+# Later stages (forecaster, app) - install when we get there
+# torch
+# streamlit

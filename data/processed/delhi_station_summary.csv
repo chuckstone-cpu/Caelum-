@@ -1,0 +1,38 @@
+row,StationId,StationName,observed_hours,missing_rate
+0,DL001,"Alipur, Delhi - DPCC",13529,0.2246
+1,DL002,"Anand Vihar, Delhi - DPCC",14789,0.1524
+2,DL003,"Ashok Vihar, Delhi - DPCC",17166,0.0162
+3,DL004,"Aya Nagar, Delhi - IMD",16165,0.0735
+4,DL005,"Bawana, Delhi - DPCC",16900,0.0314
+5,DL006,"Burari Crossing, Delhi - IMD",9341,0.4646
+6,DL007,"CRRI Mathura Road, Delhi - IMD",16922,0.0301
+7,DL008,"DTU, Delhi - CPCB",16662,0.045
+8,DL009,"Dr. Karni Singh Shooting Range, Delhi - DPCC",16886,0.0322
+9,DL010,"Dwarka-Sector 8, Delhi - DPCC",17275,0.0099
+10,DL012,"IGI Airport (T3), Delhi - IMD",16146,0.0746
+11,DL013,"IHBAS, Dilshad Garden, Delhi - CPCB",16547,0.0516
+12,DL014,"ITO, Delhi - CPCB",15748,0.0974
+13,DL015,"Jahangirpuri, Delhi - DPCC",17036,0.0236
+14,DL016,"Jawaharlal Nehru Stadium, Delhi - DPCC",17074,0.0214
+15,DL017,"Lodhi Road, Delhi - IMD",16045,0.0804
+16,DL018,"Major Dhyan Chand National Stadium, Delhi - DPCC",17222,0.013
+17,DL019,"Mandir Marg, Delhi - DPCC",16590,0.0492
+18,DL020,"Mundka, Delhi - DPCC",16860,0.0337
+19,DL021,"NSIT Dwarka, Delhi - CPCB",17183,0.0152
+20,DL022,"Najafgarh, Delhi - DPCC",16403,0.0599
+21,DL023,"Narela, Delhi - DPCC",16739,0.0406
+22,DL024,"Nehru Nagar, Delhi - DPCC",17323,0.0072
+23,DL025,"North Campus, DU, Delhi - IMD",15852,0.0915
+24,DL026,"Okhla Phase-2, Delhi - DPCC",17054,0.0226
+25,DL027,"Patparganj, Delhi - DPCC",17163,0.0163
+26,DL028,"Punjabi Bagh, Delhi - DPCC",16782,0.0382
+27,DL029,"Pusa, Delhi - DPCC",16301,0.0657
+28,DL030,"Pusa, Delhi - IMD",15550,0.1088
+29,DL031,"R K Puram, Delhi - DPCC",15397,0.1175
+30,DL032,"Rohini, Delhi - DPCC",16950,0.0285
+31,DL033,"Shadipur, Delhi - CPCB",16679,0.0441
+32,DL034,"Sirifort, Delhi - CPCB",16632,0.0468
+33,DL035,"Sonia Vihar, Delhi - DPCC",16964,0.0277
+34,DL036,"Sri Aurobindo Marg, Delhi - DPCC",17174,0.0157
+35,DL037,"Vivek Vihar, Delhi - DPCC",17024,0.0243
+36,DL038,"Wazirpur, Delhi - DPCC",17038,0.0235
